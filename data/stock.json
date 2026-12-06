@@ -97,5 +97,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "57% coton 43% acrylique, Made in Bangladesh. Col côtelé intérieur gris, tirette simili-cuir marron. TODO: photo portée/à plat fond clair + dos + mesures à plat. Jamais 'Ralph Lauren' dans les tags. Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "ea3de0a0",
+    "titre": "Pull Chaps col rond chevrons taupe homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 17,
+    "prix_cible": 14,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Étiquette XL/TG/EG, 100% coton à confirmer (étiquette floue). Maille chevrons, intérieur col bleu marine, écusson brodé. TODO: photo nette étiquette compo + dos + mesures à plat. Jamais 'Ralph Lauren' dans titre/tags. Si invendu 15/12 → 15 €."
   }
 ]
