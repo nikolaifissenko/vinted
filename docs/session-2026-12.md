@@ -5,8 +5,8 @@
 ## Calendrier
 | Date | Action |
 |---|---|
-| **10 déc.** | Tout publier (soir, 19-21 h). Ordre : manteau rouge, Nautica marine neuf, Calvin Klein, Nautica bordeaux, Chaps rouge, puis le reste |
-| **15 déc.** | Invendus → **Modifier** le prix (baisse ≥10 %, notifie les favoris). Prix cibles dans les notes de chaque article |
+| **6 déc.** | Tout publié. Ordre : manteau rouge, Nautica marine neuf, Calvin Klein, Nautica bordeaux, Chaps rouge, puis le reste |
+| **20 déc.** | Invendus → **Modifier** le prix (baisse ≥10 %, notifie les favoris). Prix cibles dans les notes de chaque article |
 | **5 janv.** | Bilan. Trench noir invendu → masquer, republier en mars via Modifier |
 
 ⚠️ **Ne jamais supprimer/republier** une annonce : interdit depuis oct. 2026 (risque de blocage). Utiliser Modifier, baisse ≥10 % ou Boost.
