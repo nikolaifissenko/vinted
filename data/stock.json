@@ -108,5 +108,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Étiquette XL/TG/EG, 100% coton à confirmer (étiquette floue). Maille chevrons, intérieur col bleu marine, écusson brodé. TODO: photo nette étiquette compo + dos + mesures à plat. Jamais 'Ralph Lauren' dans titre/tags. Si invendu 15/12 → 15 €."
+  },
+  {
+    "id": "c0b581cf",
+    "titre": "Haut gaufré U.S. Polo Assn. jaune moutarde manches longues homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 13,
+    "prix_cible": 11,
+    "prix_minimum": 9,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Maille gaufrée (waffle), Made in Pakistan, liseré col bleu marine, intérieur gris, logo brodé marine. TODO: vérifier manches longues + compo, photo dos + étiquette compo, mesures à plat. Jamais 'Ralph Lauren'. Si invendu 15/12 → 11 €."
   }
 ]
