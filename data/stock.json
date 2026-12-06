@@ -163,5 +163,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Corps 55% coton 45% acrylique, col doublé sherpa 100% polyester, Made in Bangladesh. Moumoute du col un peu tassée → 'bon état'. TODO: brosser le col, enlever peluche bleue au col, photo dos. Si invendu 15/12 → 18 €."
+  },
+  {
+    "id": "62c63021",
+    "titre": "Pull col montant boutonné American Eagle gris anthracite homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L/G, Classic Fit, 4 boutons. TODO: vérifier compo, 3e bouton différent ? boutonnières du col un peu détendues ? Si invendu 15/12 → 16 €."
   }
 ]
