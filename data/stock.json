@@ -207,5 +207,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille L, logo CK brodé ton sur ton. Marque souvent contrefaite → garder photo étiquette + étiquette compo (48 h pour prouver l'authenticité). TODO: compo, rouleau anti-peluches (points blancs), photo entière + dos. Si invendu 15/12 → 18 €."
+  },
+  {
+    "id": "6b02be84",
+    "titre": "Pull Chaps col rond rouge brique homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille XL/TG/EG, Made in Bangladesh. Écusson brodé ton sur ton, intérieur col rayé rouge/blanc. Étiquette carton visible à la manche (photo 3) → si neuf jamais porté : 'Neuf avec étiquette' + 22 €. TODO: compo (coton ?), photo dos. Jamais 'Ralph Lauren'. Si invendu 15/12 → 16 €."
   }
 ]
