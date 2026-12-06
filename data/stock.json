@@ -152,5 +152,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille S. Ligne Navtech. Logo voile brodé marine, liseré marine intérieur col. TODO: compo, défroisser les côtés, photo dos + étiquette, mesures à plat. Si invendu 15/12 → 14 €."
+  },
+  {
+    "id": "d2c19494",
+    "titre": "Pull camionneur U.S. Polo Assn. torsadé gris anthracite col moumoute homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 20,
+    "prix_cible": 17,
+    "prix_minimum": 14,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Corps 55% coton 45% acrylique, col doublé sherpa 100% polyester, Made in Bangladesh. Moumoute du col un peu tassée → 'bon état'. TODO: brosser le col, enlever peluche bleue au col, photo dos. Si invendu 15/12 → 18 €."
   }
 ]
