@@ -174,5 +174,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille L/G, Classic Fit, 4 boutons. TODO: vérifier compo, 3e bouton différent ? boutonnières du col un peu détendues ? Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "4b2c1f8b",
+    "titre": "Trench court noir croisé femme taille M",
+    "categorie": "vetements_femme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Marque ? (vérifier étiquette). Croisé 6 boutons, épaulettes, empiècement dos, plis dos, pattes de manche. Passants ceinture mais ceinture absente ? Petits fils à couper dos taille. TODO: repasser/vapeur, photo étiquette. Pièce mi-saison : si invendu fin déc. → garder pour mars."
   }
 ]
