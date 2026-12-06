@@ -141,5 +141,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille L. Logo voile brodé marine, liseré rayé rouge/gris intérieur col. TODO: compo, photo entière + dos + étiquette, mesures à plat. Si invendu 15/12 → 14 €."
+  },
+  {
+    "id": "f3004d6d",
+    "titre": "Pull Nautica Navtech col V camel maille fine homme S",
+    "categorie": "vetements_homme",
+    "prix_affiche": 16,
+    "prix_cible": 13,
+    "prix_minimum": 11,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille S. Ligne Navtech. Logo voile brodé marine, liseré marine intérieur col. TODO: compo, défroisser les côtés, photo dos + étiquette, mesures à plat. Si invendu 15/12 → 14 €."
   }
 ]
