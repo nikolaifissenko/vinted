@@ -218,5 +218,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille XL/TG/EG, Made in Bangladesh. Écusson brodé ton sur ton, intérieur col rayé rouge/blanc. Étiquette carton visible à la manche (photo 3) → si neuf jamais porté : 'Neuf avec étiquette' + 22 €. TODO: compo (coton ?), photo dos. Jamais 'Ralph Lauren'. Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "599dd72e",
+    "titre": "Pull Nautica Navtech col V rouge maille fine homme S",
+    "categorie": "vetements_homme",
+    "prix_affiche": 16,
+    "prix_cible": 13,
+    "prix_minimum": 11,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille S, ligne Navtech, logo voile brodé marine, liseré marine intérieur col. Jumeau du Navtech camel S → proposer les deux ensemble. TODO: compo, photo entière + dos. Si invendu 15/12 → 14 €."
   }
 ]
