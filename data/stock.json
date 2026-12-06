@@ -119,5 +119,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Maille gaufrée (waffle), Made in Pakistan, liseré col bleu marine, intérieur gris, logo brodé marine. TODO: vérifier manches longues + compo, photo dos + étiquette compo, mesures à plat. Jamais 'Ralph Lauren'. Si invendu 15/12 → 11 €."
+  },
+  {
+    "id": "fa23edb9",
+    "titre": "Pull Nautica col rond bordeaux maille fine homme",
+    "categorie": "vetements_homme",
+    "prix_affiche": 17,
+    "prix_cible": 14,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Logo voile brodé marine, épaules côtelées, liseré marine rayé au col. TODO: TAILLE illisible sur photo → vérifier + l'ajouter au titre; compo; défroisser (vapeur) avant photo; photo dos + étiquette. Si invendu 15/12 → 15 €."
   }
 ]
