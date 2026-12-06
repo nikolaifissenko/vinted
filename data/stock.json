@@ -196,5 +196,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille L, 100% coton, Made in China. Étiquette carton encore attachée → neuf avec étiquette (vérifier qu'il n'a jamais été porté/lavé). Col rayé bleu ciel/blanc/marine, intérieur gris. TODO: photo entière + dos. Si invendu 15/12 → 20 €."
+  },
+  {
+    "id": "c7fdb961",
+    "titre": "Pull Calvin Klein col rond bleu marine homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 20,
+    "prix_cible": 17,
+    "prix_minimum": 14,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L, logo CK brodé ton sur ton. Marque souvent contrefaite → garder photo étiquette + étiquette compo (48 h pour prouver l'authenticité). TODO: compo, rouleau anti-peluches (points blancs), photo entière + dos. Si invendu 15/12 → 18 €."
   }
 ]
