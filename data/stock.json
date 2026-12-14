@@ -240,5 +240,148 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-10-31",
     "notes": "Brand ignoto (se Zara/Mango → 24 €). Ascella-ascella 45 cm (veste piccolo), lunghezza 70 cm. TODO: cintura?, levapelucchi + vapore, segno chiaro orlo, misura spalle. Fine stagione: ribasso a 15 € ~20/11 o ripubblicare a marzo."
+  },
+  {
+    "id": "72fb7952",
+    "titre": "Pull camionneur U.S. Polo Assn. beige rayé homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 13,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "57% coton 43% acrylique, Made in Bangladesh. Col côtelé intérieur gris, tirette simili-cuir marron. TODO: photo portée/à plat fond clair + dos + mesures à plat. Jamais 'Ralph Lauren' dans les tags. Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "ea3de0a0",
+    "titre": "Pull Chaps col rond chevrons taupe homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 17,
+    "prix_cible": 14,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Étiquette XL/TG/EG, 100% coton à confirmer (étiquette floue). Maille chevrons, intérieur col bleu marine, écusson brodé. TODO: photo nette étiquette compo + dos + mesures à plat. Jamais 'Ralph Lauren' dans titre/tags. Si invendu 15/12 → 15 €."
+  },
+  {
+    "id": "c0b581cf",
+    "titre": "Haut gaufré U.S. Polo Assn. jaune moutarde manches longues homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 13,
+    "prix_cible": 11,
+    "prix_minimum": 9,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Maille gaufrée (waffle), Made in Pakistan, liseré col bleu marine, intérieur gris, logo brodé marine. TODO: vérifier manches longues + compo, photo dos + étiquette compo, mesures à plat. Jamais 'Ralph Lauren'. Si invendu 15/12 → 11 €."
+  },
+  {
+    "id": "fa23edb9",
+    "titre": "Pull Nautica col rond bordeaux maille fine homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 17,
+    "prix_cible": 14,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Logo voile brodé marine, épaules côtelées, liseré marine rayé au col. TODO: Taille XL. compo; défroisser (vapeur) avant photo; photo dos + étiquette. Si invendu 15/12 → 15 €."
+  },
+  {
+    "id": "49ef9813",
+    "titre": "Pull Nautica col V gris chiné maille fine homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 16,
+    "prix_cible": 13,
+    "prix_minimum": 11,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L. Logo voile brodé marine, liseré rayé rouge/gris intérieur col. TODO: compo, photo entière + dos + étiquette, mesures à plat. Si invendu 15/12 → 14 €."
+  },
+  {
+    "id": "f3004d6d",
+    "titre": "Pull Nautica Navtech col V camel maille fine homme S",
+    "categorie": "vetements_homme",
+    "prix_affiche": 16,
+    "prix_cible": 13,
+    "prix_minimum": 11,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille S. Ligne Navtech. Logo voile brodé marine, liseré marine intérieur col. TODO: compo, défroisser les côtés, photo dos + étiquette, mesures à plat. Si invendu 15/12 → 14 €."
+  },
+  {
+    "id": "d2c19494",
+    "titre": "Pull camionneur U.S. Polo Assn. torsadé gris anthracite col moumoute homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 20,
+    "prix_cible": 17,
+    "prix_minimum": 14,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Corps 55% coton 45% acrylique, col doublé sherpa 100% polyester, Made in Bangladesh. Moumoute du col un peu tassée → 'bon état'. TODO: brosser le col, enlever peluche bleue au col, photo dos. Si invendu 15/12 → 18 €."
+  },
+  {
+    "id": "62c63021",
+    "titre": "Pull col montant boutonné American Eagle gris anthracite homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L/G, Classic Fit, 4 boutons. TODO: vérifier compo, 3e bouton différent ? boutonnières du col un peu détendues ? Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "4b2c1f8b",
+    "titre": "Trench court noir croisé femme taille M",
+    "categorie": "vetements_femme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Marque ? (vérifier étiquette). Croisé 6 boutons, épaulettes, empiècement dos, plis dos, pattes de manche. Passants ceinture mais ceinture absente ? Petits fils à couper dos taille. TODO: repasser/vapeur, photo étiquette. Pièce mi-saison : si invendu fin déc. → garder pour mars."
+  },
+  {
+    "id": "85a07562",
+    "titre": "Pull Nautica col rond bleu marine 100% coton homme L neuf avec étiquette",
+    "categorie": "vetements_homme",
+    "prix_affiche": 22,
+    "prix_cible": 19,
+    "prix_minimum": 16,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L, 100% coton, Made in China. Étiquette carton encore attachée → neuf avec étiquette (vérifier qu'il n'a jamais été porté/lavé). Col rayé bleu ciel/blanc/marine, intérieur gris. TODO: photo entière + dos. Si invendu 15/12 → 20 €."
+  },
+  {
+    "id": "c7fdb961",
+    "titre": "Pull Calvin Klein col rond bleu marine homme L",
+    "categorie": "vetements_homme",
+    "prix_affiche": 20,
+    "prix_cible": 17,
+    "prix_minimum": 14,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille L, logo CK brodé ton sur ton. Marque souvent contrefaite → garder photo étiquette + étiquette compo (48 h pour prouver l'authenticité). TODO: compo, rouleau anti-peluches (points blancs), photo entière + dos. Si invendu 15/12 → 18 €."
+  },
+  {
+    "id": "6b02be84",
+    "titre": "Pull Chaps col rond rouge brique homme XL",
+    "categorie": "vetements_homme",
+    "prix_affiche": 18,
+    "prix_cible": 15,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille XL/TG/EG, Made in Bangladesh. Écusson brodé ton sur ton, intérieur col rayé rouge/blanc. Étiquette carton visible à la manche (photo 3) → si neuf jamais porté : 'Neuf avec étiquette' + 22 €. TODO: compo (coton ?), photo dos. Jamais 'Ralph Lauren'. Si invendu 15/12 → 16 €."
+  },
+  {
+    "id": "599dd72e",
+    "titre": "Pull Nautica Navtech col V rouge maille fine homme S",
+    "categorie": "vetements_homme",
+    "prix_affiche": 16,
+    "prix_cible": 13,
+    "prix_minimum": 11,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-12-06",
+    "notes": "Taille S, ligne Navtech, logo voile brodé marine, liseré marine intérieur col. Jumeau du Navtech camel S → proposer les deux ensemble. TODO: compo, photo entière + dos. Si invendu 15/12 → 14 €."
   }
 ]
