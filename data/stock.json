@@ -56,36 +56,36 @@
   },
   {
     "id": "493f8368",
-    "titre": "Pull U.S. Polo Assn. homme col V gris XL très bon état",
+    "titre": "Pull col V U.S. Polo Assn. gris chiné homme XL",
     "categorie": "vetements_homme",
     "prix_affiche": 15,
     "prix_cible": 12,
     "prix_minimum": 10,
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-10-05",
-    "notes": "100% acrilico. Refaire photos fond blanc + dos + étiquette compo. Jamais 'Ralph Lauren' dans les tags."
+    "notes": "100% acrylique. Liseré noir au col, logo brodé noir. TODO: photo dos + étiquette compo, mesures à plat. Jamais 'Ralph Lauren'. Si invendu 15/12 → 13 €."
   },
   {
     "id": "68443b5a",
-    "titre": "Manteau femme rouge bordeaux évasé avec col taille L très bon état",
+    "titre": "Manteau femme rouge bordeaux évasé col chemise taille L",
     "categorie": "vetements_femme",
-    "prix_affiche": 25,
-    "prix_cible": 20,
+    "prix_affiche": 22,
+    "prix_cible": 19,
     "prix_minimum": 16,
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-10-06",
-    "notes": "Étiquette 'New Collection' (sans marque). Interno felpa grigia. Taille L. TODO: compo + photo dos. Ne pas écrire 'lana' sans étiquette."
+    "notes": "Étiquette 'New Collection' (sans marque). Intérieur molleton gris, boutons-pression métal, poches passepoilées, pattes de manche à bouton. Ne pas écrire 'laine'. TODO: vérifier petite tache foncée sous 2e pression (photo 1), photo dos. Si invendu 15/12 → 19 €."
   },
   {
     "id": "d5b7c2c6",
-    "titre": "Pull camionneur demi-zip Redmond bleu marine homme taille L",
+    "titre": "Pull camionneur Redmond bleu marine col gris homme L",
     "categorie": "vetements_homme",
     "prix_affiche": 16,
     "prix_cible": 13,
     "prix_minimum": 12,
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-10-11",
-    "notes": "Redmond Clothing Outfitters. Interno collo grigio a coste, tiretto similpelle. TODO: compo (se lana → 20-22 €, 'lana' nel titolo), misure in piano, levapelucchi + rifare foto. Mai eliminare/ripubblicare: Modifica o ribasso ≥10 %."
+    "notes": "Redmond Clothing Outfitters. Col côtelé gris intérieur, tirette simili-cuir marron. TODO: vérifier taille sur étiquette (L ou 54 ?), compo (si laine → 20-22 € + 'laine' dans titre), mesures à plat, photo dos. Jamais supprimer/republier. Si invendu 15/12 → 14 €."
   },
   {
     "id": "6",
@@ -383,5 +383,16 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-12-06",
     "notes": "Taille S, ligne Navtech, logo voile brodé marine, liseré marine intérieur col. Jumeau du Navtech camel S → proposer les deux ensemble. TODO: compo, photo entière + dos. Si invendu 15/12 → 14 €."
+  },
+  {
+    "id": "6b",
+    "titre": "Delta Plus chaussures sécurité S1P SRC embout acier pointure 41 neuves étiquette",
+    "categorie": "chaussures",
+    "prix_affiche": 26,
+    "prix_cible": 22,
+    "prix_minimum": 18,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-04",
+    "notes": "Embout acier, semelle antidérapante/antistatique résistante huiles, lacets tressés noir/jaune, neuves avec étiquette d'origine"
   }
 ]
