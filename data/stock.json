@@ -86,5 +86,137 @@
     "statut": "Brouillon",
     "date_mise_en_ligne": "2026-10-11",
     "notes": "Redmond Clothing Outfitters. Interno collo grigio a coste, tiretto similpelle. TODO: compo (se lana → 20-22 €, 'lana' nel titolo), misure in piano, levapelucchi + rifare foto. Mai eliminare/ripubblicare: Modifica o ribasso ≥10 %."
+  },
+  {
+    "id": "6",
+    "titre": "Chaps Pull Col V Bleu Ciel T.M — Très bon état",
+    "categorie": "vetements_homme",
+    "prix_affiche": 22,
+    "prix_cible": 20,
+    "prix_minimum": 16,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Mesures à ajouter avant mise en ligne. Fiche complète dans listings/chaps-pull-col-v-bleu-ciel.md"
+  },
+  {
+    "id": "7",
+    "titre": "Faber-Castell Cartable Porte-Dessins Jaune Grand Format",
+    "categorie": "accessoires",
+    "prix_affiche": 24,
+    "prix_cible": 20,
+    "prix_minimum": 15,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Mesures à ajouter. Fiche : listings/faber-castell-cartable-jaune.md"
+  },
+  {
+    "id": "8",
+    "titre": "Faber-Castell Cartable Porte-Dessins Orange Grand Format",
+    "categorie": "accessoires",
+    "prix_affiche": 24,
+    "prix_cible": 20,
+    "prix_minimum": 15,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Mesures à ajouter. Fiche : listings/faber-castell-cartable-orange.md"
+  },
+  {
+    "id": "9",
+    "titre": "Sac Carpisa Bandoulière Motif Ethnique Velours Bordeaux",
+    "categorie": "accessoires",
+    "prix_affiche": 15,
+    "prix_cible": 13,
+    "prix_minimum": 9,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Velours froissé par endroits, à mentionner. Fiche : listings/carpisa-sac-velours-bordeaux.md"
+  },
+  {
+    "id": "10",
+    "titre": "Sac de Soirée Accessorize Noir Satin Nœud",
+    "categorie": "accessoires",
+    "prix_affiche": 14,
+    "prix_cible": 12,
+    "prix_minimum": 9,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Fiche : listings/accessorize-sac-soiree-noir.md"
+  },
+  {
+    "id": "11",
+    "titre": "Tote Bag Imprimé Estampe Japonaise",
+    "categorie": "accessoires",
+    "prix_affiche": 11,
+    "prix_cible": 9,
+    "prix_minimum": 6,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Pas de marque. Fiche : listings/tote-bag-estampe-japonaise.md"
+  },
+  {
+    "id": "12",
+    "titre": "Sac Bandoulière Rouge Effet Saffiano Chaîne Dorée",
+    "categorie": "accessoires",
+    "prix_affiche": 19,
+    "prix_cible": 16,
+    "prix_minimum": 12,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-01",
+    "notes": "Marque à identifier sur le fermoir avant publication. Fiche : listings/sac-rouge-saffiano-chaine.md"
+  },
+  {
+    "id": "13",
+    "titre": "Pull Nautica NavTech Col V Bordeaux Taille S",
+    "categorie": "vetements_homme",
+    "prix_affiche": 20,
+    "prix_cible": 17,
+    "prix_minimum": 13,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-05",
+    "notes": "Repasser avant photo, mesures à ajouter. Fiche : listings/nautica-pull-col-v-bordeaux.md"
+  },
+  {
+    "id": "14",
+    "titre": "Robe Zara Sequins Noire Bretelles Moulante Taille S",
+    "categorie": "vetements_femme",
+    "prix_affiche": 26,
+    "prix_cible": 21,
+    "prix_minimum": 16,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-05",
+    "notes": "Vérifier sequins manquants avant envoi. Fiche : listings/zara-robe-sequins-noire.md"
+  },
+  {
+    "id": "15",
+    "titre": "Blouse Satinée Bronze Manches Longues",
+    "categorie": "vetements_femme",
+    "prix_affiche": 12,
+    "prix_cible": 10,
+    "prix_minimum": 7,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-05",
+    "notes": "Pas de marque visible, vérifier étiquette. Fiche : listings/blouse-satinee-bronze.md"
+  },
+  {
+    "id": "16",
+    "titre": "Robe T-Shirt Longue Bordeaux Fentes Côtés S/M",
+    "categorie": "vetements_femme",
+    "prix_affiche": 14,
+    "prix_cible": 11,
+    "prix_minimum": 8,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-05",
+    "notes": "Repasser avant photo. Fiche : listings/robe-tshirt-bordeaux.md"
+  },
+  {
+    "id": "17",
+    "titre": "Escarpins Parfois Satin Bleu Marine Bout Pointu T.38",
+    "categorie": "chaussures",
+    "prix_affiche": 17,
+    "prix_cible": 14,
+    "prix_minimum": 10,
+    "statut": "Brouillon",
+    "date_mise_en_ligne": "2026-09-05",
+    "notes": "EN ATTENTE : confirmer si trace sur satin réelle ou effet de lumière avant publication — voir listings/parfois-escarpins-satin-marine.md (2 versions de prix)"
   }
 ]
